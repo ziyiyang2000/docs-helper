@@ -1,27 +1,29 @@
 # Docs Helper
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Tools, templates, and guidelines to help improve open source project documentation.
+Templates and a checklist for improving open-source project documentation.
 
-## What's Inside
+## What's inside
 
-- **README Templates** - Ready-to-use templates for different types of projects
-- **Contribution Guidelines** - Example CONTRIBUTING.md
-- **Issue Templates** - Standard GitHub issue templates
-- **Documentation Checklist** - What good docs should cover
+- [README template](templates/README_template.md)
+- [CONTRIBUTING template](templates/CONTRIBUTING.md)
+- [Documentation checklist](docs/checklist.md) — what a solid README and project docs should cover
 
-## Quick Start
+## Quick start
 
-1. Browse the `templates/` folder
-2. Copy the relevant template to your project
+1. Browse the `templates/` and `docs/` folders
+2. Copy the relevant file into your project
 3. Customize it for your needs
 
-## Why This Exists
-Good documentation is one of the highest-impact contributions you can make to open source. This repo collects practical templates and checklists to make that easier.
+## Why this exists
+
+Clear documentation is one of the highest-impact contributions you can make to open source. This repo collects practical templates and a checklist to make that easier.
 
 ## Contributing
-Pull requests welcome! Especially for more templates or improved checklists.
+
+Pull requests are welcome, especially for additional templates or an improved checklist.
 
 ## License
-MIT
+
+[MIT](LICENSE)
